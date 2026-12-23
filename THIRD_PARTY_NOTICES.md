@@ -1,0 +1,1 @@
+Moved Permanently. Redirecting to https://raw.githubusercontent.com/torrentplayer/torrentplayer/v0.3.3/THIRD_PARTY_NOTICES.md

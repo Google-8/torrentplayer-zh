@@ -1,0 +1,722 @@
+{
+ "Unknown stream.": [
+  "src-tauri\\src\\audio.rs",
+  207,
+  "ipc"
+ ],
+ "Unknown file.": [
+  "src-tauri\\src\\commands.rs",
+  262,
+  "ipc"
+ ],
+ "The conversion was cancelled.": [
+  "src-tauri\\src\\convert.rs",
+  172,
+  "ipc"
+ ],
+ "could not run FFmpeg: {0}": [
+  "src-tauri\\src\\convert.rs",
+  274,
+  "err"
+ ],
+ "FFmpeg did not start writing in time": [
+  "src-tauri\\src\\convert.rs",
+  276,
+  "err"
+ ],
+ "FFmpeg stopped before writing any video: {0}": [
+  "src-tauri\\src\\convert.rs",
+  278,
+  "err"
+ ],
+ "the video's codec can't be played: {0}": [
+  "src-tauri\\src\\convert.rs",
+  282,
+  "err"
+ ],
+ "reading FFmpeg's output failed: {0}": [
+  "src-tauri\\src\\convert.rs",
+  284,
+  "err"
+ ],
+ "http://tauri.localhost": [
+  "src-tauri\\src\\core.rs",
+  220,
+  "owned"
+ ],
+ "https://tauri.localhost": [
+  "src-tauri\\src\\core.rs",
+  221,
+  "owned"
+ ],
+ "http://localhost:5173": [
+  "src-tauri\\src\\core.rs",
+  224,
+  "owned"
+ ],
+ "Unknown torrent.": [
+  "src-tauri\\src\\downloads.rs",
+  296,
+  "ipc"
+ ],
+ "This torrent was removed from the library.": [
+  "src-tauri\\src\\downloads.rs",
+  1084,
+  "owned"
+ ],
+ "Timed out finding the torrent.": [
+  "src-tauri\\src\\downloads.rs",
+  1100,
+  "owned"
+ ],
+ "link:https://example.org/a.torrent": [
+  "src-tauri\\src\\downloads.rs",
+  1259,
+  "owned"
+ ],
+ "{message}": [
+  "src-tauri\\src\\error.rs",
+  48,
+  "err"
+ ],
+ "failed to start the Tauri application": [
+  "src-tauri\\src\\lib.rs",
+  269,
+  "ctx"
+ ],
+ "magnet:?xt=urn:btih:dd8255ecdc7ca55fb0bbf81323d87062db1f6d1c": [
+  "src-tauri\\src\\library.rs",
+  352,
+  "owned"
+ ],
+ "could not start the network manager": [
+  "src-tauri\\src\\network.rs",
+  172,
+  "ctx"
+ ],
+ "The search was cancelled.": [
+  "src-tauri\\src\\search.rs",
+  439,
+  "ipc"
+ ],
+ "storage.downloadDir": [
+  "src-tauri\\src\\settings.rs",
+  271,
+  "owned"
+ ],
+ "bandwidth.peerLimit": [
+  "src-tauri\\src\\settings.rs",
+  277,
+  "owned"
+ ],
+ "the playback library is unavailable": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  116,
+  "err"
+ ],
+ "invalid library value: {0}": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  119,
+  "err"
+ ],
+ "library schema version {0} is newer than this app supports": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  122,
+  "err"
+ ],
+ "could not prepare the library database: {0}": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  125,
+  "err"
+ ],
+ "library database operation failed: {0}": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  128,
+  "err"
+ ],
+ "Lecture'); DROP TABLE playback; --": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  528,
+  "owned"
+ ],
+ "Course ?1; DELETE FROM playback": [
+  "crates\\torrentplayer-library\\src\\progress.rs",
+  529,
+  "owned"
+ ],
+ "items: the queue can hold at most {MAX_QUEUE_ITEMS} items.": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  106,
+  "err"
+ ],
+ "items[{index}]: {reason}": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  109,
+  "err"
+ ],
+ "items[{index}]: the id is used by an earlier item.": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  117,
+  "err"
+ ],
+ "current: no item has this id.": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  123,
+  "err"
+ ],
+ "could not write the queue file: {0}": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  134,
+  "err"
+ ],
+ "could not encode the queue: {0}": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  137,
+  "err"
+ ],
+ "the existing queue file could not be backed up, so it was not replaced: {0}": [
+  "crates\\torrentplayer-library\\src\\queue.rs",
+  141,
+  "err"
+ ],
+ "the subtitle file is larger than 5 MiB": [
+  "crates\\torrentplayer-media\\src\\cues.rs",
+  82,
+  "err"
+ ],
+ "this is not an SRT, WebVTT, ASS, or SSA subtitle file": [
+  "crates\\torrentplayer-media\\src\\cues.rs",
+  85,
+  "err"
+ ],
+ "the subtitle file has no subtitles in it": [
+  "crates\\torrentplayer-media\\src\\cues.rs",
+  88,
+  "err"
+ ],
+ "00:00:01,000 --> 00:00:02,000\\n": [
+  "crates\\torrentplayer-media\\src\\cues.rs",
+  782,
+  "owned"
+ ],
+ "{0} was not found": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  57,
+  "err"
+ ],
+ "could not start {0}: {1}": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  60,
+  "err"
+ ],
+ "{0} took too long": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  63,
+  "err"
+ ],
+ "{program} failed: {message}": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  67,
+  "err"
+ ],
+ "{0} gave unexpected output": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  75,
+  "err"
+ ],
+ "reading from {0} failed: {1}": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  78,
+  "err"
+ ],
+ "N-118000-g1234abcd": [
+  "crates\\torrentplayer-media\\src\\ffmpeg.rs",
+  620,
+  "owned"
+ ],
+ "the conversion did not start with an MP4 initialization segment": [
+  "crates\\torrentplayer-media\\src\\fragmented.rs",
+  45,
+  "err"
+ ],
+ "Show/Show.S01E01.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  210,
+  "owned"
+ ],
+ "Show/Show.S01E01.en.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  211,
+  "owned"
+ ],
+ "Show/show.s01e01.English.forced.SRT": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  213,
+  "owned"
+ ],
+ "Show/Show.S01E02.en.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  217,
+  "owned"
+ ],
+ "Show/Show.S01E010.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  218,
+  "owned"
+ ],
+ "Pack/Subs/Show.S01E01/2_English.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  240,
+  "owned"
+ ],
+ "Pack/Subs/Show.S01E01/3_French.ass": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  245,
+  "owned"
+ ],
+ "Pack/Subtitles/Show.S01E01.pt-BR.vtt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  250,
+  "owned"
+ ],
+ "Pack/Subs/Show.S01E02/2_English.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  255,
+  "owned"
+ ],
+ "Pack/Subs/English.srt": [
+  "crates\\torrentplayer-media\\src\\matching.rs",
+  259,
+  "owned"
+ ],
+ "not an MP4, MOV, Matroska, or WebM file": [
+  "crates\\torrentplayer-media\\src\\probe.rs",
+  23,
+  "err"
+ ],
+ "the container is malformed: {0}": [
+  "crates\\torrentplayer-media\\src\\probe.rs",
+  26,
+  "err"
+ ],
+ "the container header needs too many reads": [
+  "crates\\torrentplayer-media\\src\\probe.rs",
+  29,
+  "err"
+ ],
+ "reading the file failed: {0}": [
+  "crates\\torrentplayer-media\\src\\probe.rs",
+  32,
+  "err"
+ ],
+ "traffic is blocked by the kill switch: {0}": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  13,
+  "err"
+ ],
+ "IPv6 is turned off while traffic goes through a VPN or proxy": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  16,
+  "err"
+ ],
+ "refused a connection to an address on the local network": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  20,
+  "err"
+ ],
+ "network interface unavailable: {0}": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  26,
+  "err"
+ ],
+ "could not reach the proxy: {0}": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  29,
+  "err"
+ ],
+ "proxy: {0}": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  32,
+  "err"
+ ],
+ "timed out": [
+  "crates\\torrentplayer-net\\src\\error.rs",
+  35,
+  "err"
+ ],
+ "Incoming peer connections off": [
+  "crates\\torrentplayer-net\\src\\incoming.rs",
+  293,
+  "owned"
+ ],
+ "the router did not say its external address": [
+  "crates\\torrentplayer-net\\src\\incoming.rs",
+  1054,
+  "owned"
+ ],
+ "the connection is being verified; traffic waits until it is": [
+  "crates\\torrentplayer-net\\src\\network.rs",
+  437,
+  "owned"
+ ],
+ "the network is stopped": [
+  "crates\\torrentplayer-net\\src\\network.rs",
+  442,
+  "owned"
+ ],
+ "direct (no VPN or proxy)": [
+  "crates\\torrentplayer-net\\src\\network.rs",
+  462,
+  "owned"
+ ],
+ "the SOCKS5 protocol was violated: {0}": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  137,
+  "err"
+ ],
+ "the proxy refused every offered authentication method": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  141,
+  "err"
+ ],
+ "the proxy rejected the username or password": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  144,
+  "err"
+ ],
+ "proxy usernames and passwords must be 1-255 bytes": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  147,
+  "err"
+ ],
+ "the host name cannot be sent through SOCKS5": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  150,
+  "err"
+ ],
+ "only CONNECT is supported": [
+  "crates\\torrentplayer-net\\src\\socks5.rs",
+  156,
+  "err"
+ ],
+ "the file is too large to be a WireGuard configuration": [
+  "crates\\torrentplayer-net\\src\\wireguard.rs",
+  106,
+  "err"
+ ],
+ "line {line}: {message}": [
+  "crates\\torrentplayer-net\\src\\wireguard.rs",
+  109,
+  "err"
+ ],
+ "[Interface]\\nAddress = 10.0.0.2/32\\n": [
+  "crates\\torrentplayer-net\\src\\wireguard.rs",
+  778,
+  "owned"
+ ],
+ "Too many searches in a short time. Wait a few seconds and try again.": [
+  "crates\\torrentplayer-search\\src\\lib.rs",
+  56,
+  "err"
+ ],
+ "The search service sent a response that was too large.": [
+  "crates\\torrentplayer-search\\src\\lib.rs",
+  62,
+  "err"
+ ],
+ "The search service sent a response TorrentPlayer could not read.": [
+  "crates\\torrentplayer-search\\src\\lib.rs",
+  65,
+  "err"
+ ],
+ "the stream is too long": [
+  "crates\\torrentplayer-search\\src\\sse.rs",
+  38,
+  "err"
+ ],
+ "the stream has too many events": [
+  "crates\\torrentplayer-search\\src\\sse.rs",
+  41,
+  "err"
+ ],
+ "Enter the SOCKS5 proxy's host and port.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  584,
+  "owned"
+ ],
+ "Import a WireGuard configuration.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  587,
+  "owned"
+ ],
+ "Enter a folder path.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  774,
+  "owned"
+ ],
+ "Device paths are not supported; choose a normal folder.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  777,
+  "owned"
+ ],
+ "Network folders are not supported; choose a folder on this computer.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  781,
+  "owned"
+ ],
+ "Enter a full path (for example D:\\\\Lectures or /home/me/Lectures).": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  787,
+  "owned"
+ ],
+ "Choose a folder, not the root of a drive.": [
+  "crates\\torrentplayer-settings\\src\\model.rs",
+  809,
+  "owned"
+ ],
+ "Settings changes must be a JSON object.": [
+  "crates\\torrentplayer-settings\\src\\patch.rs",
+  20,
+  "err"
+ ],
+ "The settings change is too large.": [
+  "crates\\torrentplayer-settings\\src\\patch.rs",
+  23,
+  "err"
+ ],
+ "{0}: there is no such setting.": [
+  "crates\\torrentplayer-settings\\src\\patch.rs",
+  26,
+  "err"
+ ],
+ "{0}: the value has the wrong type.": [
+  "crates\\torrentplayer-settings\\src\\patch.rs",
+  29,
+  "err"
+ ],
+ "The system credential store refused the request. Unlock it and try again.": [
+  "crates\\torrentplayer-settings\\src\\secrets.rs",
+  125,
+  "err"
+ ],
+ "could not write the settings file: {0}": [
+  "crates\\torrentplayer-settings\\src\\store.rs",
+  56,
+  "err"
+ ],
+ "could not encode the settings: {0}": [
+  "crates\\torrentplayer-settings\\src\\store.rs",
+  59,
+  "err"
+ ],
+ "could not generate a session token: {0}": [
+  "crates\\torrentplayer-stream\\src\\server.rs",
+  149,
+  "err"
+ ],
+ "could not bind the loopback stream server: {0}": [
+  "crates\\torrentplayer-stream\\src\\server.rs",
+  152,
+  "err"
+ ],
+ "malformed bencode at byte {0}": [
+  "crates\\torrentplayer-swarm\\src\\bencode.rs",
+  62,
+  "err"
+ ],
+ "bencode nested too deeply": [
+  "crates\\torrentplayer-swarm\\src\\bencode.rs",
+  64,
+  "err"
+ ],
+ "bencode has too many values": [
+  "crates\\torrentplayer-swarm\\src\\bencode.rs",
+  66,
+  "err"
+ ],
+ "the .torrent file is malformed: {0}": [
+  "crates\\torrentplayer-swarm\\src\\metainfo.rs",
+  19,
+  "err"
+ ],
+ "the .torrent file is invalid: {0}": [
+  "crates\\torrentplayer-swarm\\src\\metainfo.rs",
+  23,
+  "err"
+ ],
+ "i/o: {0}": [
+  "crates\\torrentplayer-swarm\\src\\peer.rs",
+  149,
+  "err"
+ ],
+ "network: {0}": [
+  "crates\\torrentplayer-swarm\\src\\peer.rs",
+  151,
+  "err"
+ ],
+ "protocol: {0}": [
+  "crates\\torrentplayer-swarm\\src\\peer.rs",
+  153,
+  "err"
+ ],
+ "connected to ourselves": [
+  "crates\\torrentplayer-swarm\\src\\peer.rs",
+  157,
+  "err"
+ ],
+ "invalid {0}": [
+  "crates\\torrentplayer-swarm\\src\\peer.rs",
+  159,
+  "err"
+ ],
+ "could not create the piece cache: {0}": [
+  "crates\\torrentplayer-swarm\\src\\torrent.rs",
+  178,
+  "err"
+ ],
+ "unknown file": [
+  "crates\\torrentplayer-swarm\\src\\torrent.rs",
+  181,
+  "err"
+ ],
+ "could not start tracker communication: {0}": [
+  "crates\\torrentplayer-swarm\\src\\torrent.rs",
+  184,
+  "err"
+ ],
+ "could not set up web seeds: {0}": [
+  "crates\\torrentplayer-swarm\\src\\torrent.rs",
+  187,
+  "err"
+ ],
+ "not a BitTorrent handshake": [
+  "crates\\torrentplayer-swarm\\src\\wire.rs",
+  110,
+  "err"
+ ],
+ "the peer is serving a different torrent": [
+  "crates\\torrentplayer-swarm\\src\\wire.rs",
+  112,
+  "err"
+ ],
+ "frame of {0} bytes exceeds the limit": [
+  "crates\\torrentplayer-swarm\\src\\wire.rs",
+  114,
+  "err"
+ ],
+ "malformed message {0}": [
+  "crates\\torrentplayer-swarm\\src\\wire.rs",
+  116,
+  "err"
+ ],
+ "the torrent contains an unsafe file path: {0}": [
+  "crates\\torrentplayer-torrent\\src\\engine.rs",
+  161,
+  "err"
+ ],
+ "the torrent has too many files": [
+  "crates\\torrentplayer-torrent\\src\\engine.rs",
+  164,
+  "err"
+ ],
+ "timed out looking for the torrent's metadata; there may be no peers": [
+  "crates\\torrentplayer-torrent\\src\\engine.rs",
+  167,
+  "err"
+ ],
+ "unknown torrent": [
+  "crates\\torrentplayer-torrent\\src\\engine.rs",
+  170,
+  "err"
+ ],
+ "torrent engine error: {0}": [
+  "crates\\torrentplayer-torrent\\src\\engine.rs",
+  184,
+  "err"
+ ],
+ "the path is empty": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  20,
+  "err"
+ ],
+ "the path is nested too deeply": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  23,
+  "err"
+ ],
+ "the path contains a relative component ({0:?})": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  26,
+  "err"
+ ],
+ "a path component is too long": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  29,
+  "err"
+ ],
+ "a path component contains a forbidden character ({0:?})": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  33,
+  "err"
+ ],
+ "a path component ends with a dot or space ({0:?})": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  37,
+  "err"
+ ],
+ "a path component is a reserved device name ({0:?})": [
+  "crates\\torrentplayer-torrent\\src\\paths.rs",
+  41,
+  "err"
+ ],
+ "the link is empty or too long": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  40,
+  "err"
+ ],
+ "only magnet links and http(s) links to .torrent files are supported": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  43,
+  "err"
+ ],
+ "the link is not valid": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  46,
+  "err"
+ ],
+ "the .torrent file is empty or larger than 16 MiB": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  49,
+  "err"
+ ],
+ "could not download the .torrent file: {0}": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  52,
+  "err"
+ ],
+ "the link leads to a magnet link, not a .torrent file": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  56,
+  "err"
+ ],
+ "the link leads to the local network, which is not allowed": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  61,
+  "err"
+ ],
+ "http://169.254.169.254/latest/meta-data/": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  561,
+  "owned"
+ ],
+ "http://192.168.1.1/a.torrent": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  563,
+  "owned"
+ ],
+ "http://localhost/a.torrent": [
+  "crates\\torrentplayer-torrent\\src\\source.rs",
+  565,
+  "owned"
+ ]
+}
