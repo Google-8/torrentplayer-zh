@@ -1,3 +1,12 @@
+> **简体中文汉化版说明**
+> 
+> 本项目是 [TorrentPlayer](https://github.com/torrentplayer/torrentplayer) 原版软件的简体中文汉化版。
+> 
+> - **致谢**：感谢原作者为社区开发的优秀软件！
+> - **声明**：本项目仅做本地化翻译与界面修改，底层核心代码与版权归原作者所有。
+> - **开源协议**：本项目遵循原项目的 Apache-2.0 与 MIT 许可证开源。
+> 
+> ---
 <p align="center">
   <img src="assets/app-icon.png" alt="TorrentPlayer logo: a play button ringed by swarm peers" width="128" height="128">
 </p>
